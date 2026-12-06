@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гастрономическое удовольствие — шаурма, донер и выпечка в Заринске</title>
+  <meta name="description" content="Шаурма, донер, хот-доги, пирожки и беляши в Заринске. Готовим на открытом огне из свежих продуктов. Ул. Демонстрационная, 1. Ежедневно с 8:00 до 22:00. Доставка по городу." />
+  <meta name="theme-color" content="#160c07" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Гастрономическое удовольствие — шаурма в Заринске" />
+  <meta property="og:description" content="Сочная шаурма, донер, хот-доги, домашние пирожки и беляши. Ул. Демонстрационная. Ежедневно 8:00–22:00." />
+  <meta property="og:locale" content="ru_RU" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23ff7a18'/%3E%3Ctext x='50' y='70' font-family='Arial,Helvetica,sans-serif' font-size='54' font-weight='bold' text-anchor='middle' fill='%231b0d06'%3E%D0%93%D0%A3%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #160c07;
+      --card: #271610;
+      --card-2: #321d14;
+      --accent: #ff7a18;
+      --accent-2: #ff2e2e;
+      --gold: #ffb020;
+      --text: #fff4ec;
+      --muted: #c8ac9c;
+      --border: rgba(255, 170, 120, 0.14);
+      --radius: 18px;
+      --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      --maxw: 1180px;
+      --font-body: 'Manrope', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-head: 'Unbounded', 'Manrope', 'Segoe UI', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 92px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background:
+        radial-gradient(900px 600px at 82% -8%, rgba(255, 90, 20, 0.18), transparent 60%),
+        radial-gradient(760px 520px at -5% 18%, rgba(255, 46, 46, 0.10), transparent 55%),
+        var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img,
+    svg {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .grad {
+      background: linear-gradient(100deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(22, 12, 7, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.3s, background 0.3s;
+    }
+
+    .site-header.scrolled {
+      background: rgba(22, 12, 7, 0.96);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .nav {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--text);
+      flex: none;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      box-shadow: 0 8px 20px rgba(255, 90, 20, 0.4);
+      flex: none;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-text strong {
+      font-family: var(--font-head);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-text small {
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .mobile-only {
+      display: none;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: none;
+    }
+
+    .desktop-phone {
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      font-size: 0.98rem;
+      transition: color 0.2s;
+    }
+
+    .desktop-phone:hover {
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 26px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, color 0.2s, background 0.2s;
+    }
+
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      border-radius: 11px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #1b0d06;
+      box-shadow: 0 10px 30px rgba(255, 90, 20, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px rgba(255, 90, 20, 0.5);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .burger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      padding: 0 10px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      cursor: pointer;
+    }
+
+    .burger span {
+      display: block;
+      height: 2px;
+      width: 100%;
+      background: var(--text);
+      border-radius: 2px;
+      transition: transform 0.25s, opacity 0.25s;
+    }
+
+    .site-header.nav-open .burger span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .site-header.nav-open .burger span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .site-header.nav-open .burger span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      padding: clamp(44px, 7vw, 92px) 0 clamp(36px, 5vw, 64px);
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: rgba(255, 122, 24, 0.12);
+      border: 1px solid rgba(255, 122, 24, 0.3);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-head);
+      font-size: clamp(2.1rem, 5vw, 3.9rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero-lead {
+      max-width: 560px;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      list-style: none;
+      margin-top: 30px;
+    }
+
+    .hero-facts li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .hero-facts span {
+      font-size: 1rem;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 400px;
+    }
+
+    .plate {
+      width: min(360px, 78%);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 28%, #ffc061, #ff7a18 46%, #b81f1f 100%);
+      display: grid;
+      place-items: center;
+      position: relative;
+      box-shadow: 0 34px 74px rgba(255, 80, 20, 0.35), inset 0 -22px 44px rgba(0, 0, 0, 0.28);
+      animation: floaty 6.5s ease-in-out infinite;
+    }
+
+    .plate::after {
+      content: "";
+      position: absolute;
+      inset: -16px;
+      border: 2px dashed rgba(255, 180, 120, 0.35);
+      border-radius: 50%;
+      animation: spin 30s linear infinite;
+    }
+
+    .plate-emoji {
+      font-size: clamp(5rem, 12vw, 9rem);
+      filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.38));
+    }
+
+    .float-chip {
+      position: absolute;
+      background: rgba(28, 15, 9, 0.92);
+      border: 1px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+      animation: floaty 5s ease-in-out infinite;
+      white-space: nowrap;
+    }
+
+    .chip-1 { top: 7%; right: 0; }
+    .chip-2 { bottom: 12%; left: -4%; animation-delay: 0.8s; }
+    .chip-3 { bottom: -1%; right: 6%; animation-delay: 1.6s; color: var(--gold); }
+
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* ---------- Sections ---------- */
+    .section {
+      padding: clamp(56px, 8vw, 96px) 0;
+    }
+
+    .section-menu {
+      background: linear-gradient(180deg, transparent, rgba(255, 120, 30, 0.05) 18%, rgba(255, 120, 30, 0.05) 82%, transparent);
+    }
+
+    .section-head {
+      max-width: 660px;
+      margin: 0 auto 42px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-head);
+      font-size: clamp(1.7rem, 3.6vw, 2.6rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      margin-bottom: 14px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* ---------- Advantages ---------- */
+    .adv-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .adv-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: transform 0.25s, border-color 0.25s, background 0.25s;
+    }
+
+    .adv-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255, 150, 90, 0.42);
+      background: var(--card-2);
+    }
+
+    .adv-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      font-size: 1.6rem;
+      background: rgba(255, 122, 24, 0.12);
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+
+    .adv-card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .adv-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* ---------- Menu ---------- */
+    .menu-filter {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 38px;
+    }
+
+    .tab {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: color 0.2s, border-color 0.2s, background 0.2s, box-shadow 0.2s;
+    }
+
+    .tab:hover {
+      color: var(--text);
+      border-color: rgba(255, 150, 90, 0.4);
+    }
+
+    .tab.is-active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #1b0d06;
+      border-color: transparent;
+      box-shadow: 0 8px 24px rgba(255, 90, 20, 0.35);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(258px, 1fr));
+      gap: 20px;
+    }
+
+    .dish {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+
+    .dish:hover {
+      transform: translateY(-6px);
+      border-color: rgba(255, 150, 90, 0.45);
+      box-shadow: var(--shadow);
+    }
+
+    .dish.is-hidden {
+      display: none;
+    }
+
+    .dish-thumb {
+      height: 150px;
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      background: var(--card-2);
+    }
+
+    .dish-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .dish:hover .dish-thumb img {
+      transform: scale(1.06);
+    }
+
+    .dish-thumb::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.3));
+      pointer-events: none;
+    }
+
+    [data-category="shawarma"] .dish-thumb { background: linear-gradient(135deg, #ff8a3d, #d81f2a); }
+    [data-category="doner"] .dish-thumb { background: linear-gradient(135deg, #ffb020, #e0531b); }
+    [data-category="bakery"] .dish-thumb { background: linear-gradient(135deg, #d9a066, #9c5a2c); }
+    [data-category="snacks"] .dish-thumb { background: linear-gradient(135deg, #ffd166, #e8841c); }
+    [data-category="drinks"] .dish-thumb { background: linear-gradient(135deg, #38bdf8, #2563eb); }
+
+    .hit {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      background: rgba(20, 10, 6, 0.78);
+      color: var(--gold);
+      border: 1px solid rgba(255, 176, 32, 0.5);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      backdrop-filter: blur(4px);
+    }
+
+    .dish-body {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 18px;
+      flex: 1;
+    }
+
+    .dish-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .dish-head h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .dish-price {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    .dish-body p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    .dish-meta {
+      margin-top: auto;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: rgba(200, 172, 156, 0.75);
+    }
+
+    /* ---------- Delivery ---------- */
+    .delivery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .delivery-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: transform 0.25s, border-color 0.25s, background 0.25s;
+    }
+
+    .delivery-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255, 150, 90, 0.42);
+      background: var(--card-2);
+    }
+
+    .delivery-card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .delivery-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .delivery-note {
+      margin-top: 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .delivery-note strong {
+      color: var(--text);
+    }
+
+    /* ---------- Reviews ---------- */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .review {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 3px;
+      font-size: 0.95rem;
+    }
+
+    .review p {
+      color: rgba(255, 244, 236, 0.92);
+      font-size: 0.96rem;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: auto;
+    }
+
+    .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #1b0d06;
+      flex: none;
+    }
+
+    .review-author b {
+      display: block;
+      font-size: 0.94rem;
+    }
+
+    .review-author span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* ---------- Contacts ---------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .contact-ico {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: rgba(255, 122, 24, 0.12);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      flex: none;
+    }
+
+    .contact-item h3 {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 3px;
+      font-weight: 800;
+    }
+
+    .contact-item a,
+    .contact-item span {
+      color: var(--text);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1.05rem;
+    }
+
+    .contact-item a:hover {
+      color: var(--accent);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .map-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      min-height: 360px;
+      background: radial-gradient(circle at 50% 40%, #2a1810, #150b06);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 26px;
+    }
+
+    .map-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 170, 120, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 170, 120, 0.08) 1px, transparent 1px);
+      background-size: 38px 38px;
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, #000, transparent 82%);
+      mask-image: radial-gradient(circle at 50% 50%, #000, transparent 82%);
+    }
+
+    .map-inner {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .map-pin {
+      font-size: 2.6rem;
+      animation: floaty 4s ease-in-out infinite;
+    }
+
+    .map-label {
+      font-weight: 700;
+      margin-top: 6px;
+    }
+
+    .map-btn {
+      margin-top: 16px;
+    }
+
+    /* ---------- CTA ---------- */
+    .cta-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(255, 122, 24, 0.16), rgba(255, 46, 46, 0.12));
+      border: 1px solid rgba(255, 150, 90, 0.25);
+      border-radius: 28px;
+      padding: clamp(34px, 5vw, 58px) 24px;
+    }
+
+    .cta-box h2 {
+      font-family: var(--font-head);
+      font-size: clamp(1.6rem, 3.6vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.015em;
+    }
+
+    .cta-box p {
+      color: var(--muted);
+      max-width: 520px;
+    }
+
+    /* ---------- Footer ---------- */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 44px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 30px;
+    }
+
+    .footer-brand .brand {
+      margin-bottom: 14px;
+    }
+
+    .footer-brand p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      max-width: 300px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 14px;
+      font-weight: 800;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: rgba(255, 244, 236, 0.85);
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    /* ---------- Floating call ---------- */
+    .call-fab {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 90;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: none;
+      place-items: center;
+      font-size: 1.5rem;
+      text-decoration: none;
+      box-shadow: 0 12px 30px rgba(255, 80, 20, 0.55);
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 12px 30px rgba(255, 80, 20, 0.5); }
+      50% { box-shadow: 0 12px 36px rgba(255, 80, 20, 0.9); }
+    }
+
+    /* ---------- Reveal ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 1024px) {
+      .desktop-phone { display: none; }
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        text-align: center;
+      }
+
+      .hero-copy { order: 1; }
+      .hero-visual { order: 2; min-height: 340px; }
+      .hero-lead { margin-left: auto; margin-right: auto; }
+      .hero-actions,
+      .hero-facts { justify-content: center; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 860px) {
+      .burger { display: flex; }
+
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2px;
+        background: rgba(22, 12, 7, 0.98);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--border);
+        padding: 14px 20px 20px;
+        transform: translateY(-10px);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform 0.25s ease, opacity 0.25s ease, visibility 0.25s;
+      }
+
+      .site-header.nav-open .nav-links {
+        transform: none;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+
+      .nav-links a {
+        width: 100%;
+        padding: 13px 10px;
+        border-radius: 10px;
+      }
+
+      .nav-links a:hover {
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      .mobile-only {
+        display: block;
+        color: var(--accent) !important;
+        font-weight: 800;
+        margin-top: 6px;
+      }
+
+      .call-fab { display: grid; }
+    }
+
+    @media (max-width: 600px) {
+      .nav-actions .btn { display: none; }
+      .brand-text strong { font-size: 0.78rem; }
+      .brand-text small { font-size: 0.56rem; letter-spacing: 0.18em; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .float-chip { font-size: 0.72rem; padding: 6px 11px; }
+      .chip-2 { left: 0; }
+      .section { padding: 52px 0; }
+      .site-footer { padding-bottom: 84px; }
+    }
+
+    @media (max-width: 400px) {
+      .brand-text strong { font-size: 0.7rem; }
+      .brand-mark { width: 40px; height: 40px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        scroll-behavior: auto !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="site-header" id="header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Гастрономическое удовольствие — на главную">
+        <span class="brand-mark" aria-hidden="true">🔥</span>
+        <span class="brand-text">
+          <strong>Гастрономическое</strong>
+          <small>удовольствие</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#advantages">Почему мы</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <a class="mobile-only" href="tel:+79000000000">+7 900 000-00-00</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="desktop-phone" href="tel:+79000000000">+7 900 000-00-00</a>
+        <a class="btn btn-primary btn-sm" href="tel:+79000000000">Заказать</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">🔥 Свежая шаурма каждый день</span>
+          <h1>Шаурма, от которой <span class="grad">слюнки текут</span></h1>
+          <p class="hero-lead">Готовим на открытом огне из свежих продуктов. Хрустящий лаваш, сочное мясо, фирменные соусы — и всё это в самом центре Заринска.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Смотреть меню</a>
+            <a class="btn btn-ghost" href="tel:+71234567890">📞 Позвонить</a>
+          </div>
+          <ul class="hero-facts">
+            <li><span aria-hidden="true">🕗</span> Ежедневно 8:00–22:00</li>
+            <li><span aria-hidden="true">📍</span> ул. Демонстрационная, 1</li>
+            <li><span aria-hidden="true">⚡</span> Готовим за 5 минут</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="plate"><span class="plate-emoji">🌯</span></div>
+          <div class="float-chip chip-1">Хит продаж</div>
+          <div class="float-chip chip-2">Свежие овощи</div>
+          <div class="float-chip chip-3">🍟 + 🌯 = ❤️</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Почему мы</span>
+          <h2>Вкус, за которым возвращаются</h2>
+          <p>Готовим так, как готовили бы для себя: без компромиссов и вчерашних продуктов.</p>
+        </div>
+        <div class="adv-grid">
+          <article class="adv-card reveal">
+            <div class="adv-icon" aria-hidden="true">🥩</div>
+            <h3>Свежие продукты</h3>
+            <p>Мясо, овощи и лаваш привозят каждое утро. Никаких заготовок «на потом».</p>
+          </article>
+          <article class="adv-card reveal">
+            <div class="adv-icon" aria-hidden="true">⚡</div>
+            <h3>Готовим за 5 минут</h3>
+            <p>Не нужно ждать — забирайте горячую шаурму уже через несколько минут.</p>
+          </article>
+          <article class="adv-card reveal">
+            <div class="adv-icon" aria-hidden="true">🕗</div>
+            <h3>С 8 до 22 часов</h3>
+            <p>Открыты каждый день: успеете и на завтрак, и на поздний ужин.</p>
+          </article>
+          <article class="adv-card reveal">
+            <div class="adv-icon" aria-hidden="true">🛵</div>
+            <h3>Доставка по городу</h3>
+            <p>Привезём прямо к двери — горячим и вовремя. Бесплатно от 500 ₽.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section section-menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Меню</span>
+          <h2>Всё, что хочется</h2>
+          <p>Шаурма, донеры, хот-доги, домашняя выпечка и закуски. Актуальные цены уточняйте по телефону.</p>
+        </div>
+
+        <div class="menu-filter" role="tablist" aria-label="Категории меню">
+          <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">Всё</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="shawarma">Шаурма</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="doner">Донер и хот-доги</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="bakery">Выпечка</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="snacks">Закуски</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="drinks">Напитки</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="dish reveal" data-category="shawarma">
+            <span class="hit">Хит</span>
+            <div class="dish-thumb">
+              <img src="images/shawarma-classic.jpg" alt="Шаурма классическая" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Шаурма классическая</h3><span class="dish-price">250 ₽</span></div>
+              <p>Курица, свежие овощи, фирменный соус и хрустящий лаваш.</p>
+              <div class="dish-meta">~350 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="shawarma">
+            <div class="dish-thumb">
+              <img src="images/shawarma-beef.jpg" alt="Шаурма с говядиной" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Шаурма с говядиной</h3><span class="dish-price">320 ₽</span></div>
+              <p>Сочная говядина, овощи и нежный чесночный соус.</p>
+              <div class="dish-meta">~380 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="shawarma">
+            <div class="dish-thumb">
+              <img src="images/shawarma-spicy.jpg" alt="Шаурма острая" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Шаурма острая</h3><span class="dish-price">280 ₽</span></div>
+              <p>Курица, халапеньо и острый соус для любителей погорячее.</p>
+              <div class="dish-meta">~350 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="shawarma">
+            <div class="dish-thumb">
+              <img src="images/shawarma-cheese.jpg" alt="Шаурма сырная" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Шаурма сырная</h3><span class="dish-price">300 ₽</span></div>
+              <p>Курица, двойной сыр и сливочный соус.</p>
+              <div class="dish-meta">~370 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="shawarma">
+            <span class="hit">Хит</span>
+            <div class="dish-thumb">
+              <img src="images/shawarma-xxl.jpg" alt="Шаурма XXL" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Шаурма XXL</h3><span class="dish-price">380 ₽</span></div>
+              <p>Двойная порция мяса и овощей — для по-настоящему голодных.</p>
+              <div class="dish-meta">~550 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="doner">
+            <div class="dish-thumb">
+              <img src="images/doner-chicken.jpg" alt="Донер с курицей" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Донер с курицей</h3><span class="dish-price">270 ₽</span></div>
+              <p>Мягкая булочка, курица, овощи и соус на выбор.</p>
+              <div class="dish-meta">~340 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="doner">
+            <div class="dish-thumb">
+              <img src="images/doner-beef.jpg" alt="Донер с говядиной" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Донер с говядиной</h3><span class="dish-price">330 ₽</span></div>
+              <p>Говядина, свежие овощи и пикантный соус.</p>
+              <div class="dish-meta">~370 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="doner">
+            <div class="dish-thumb">
+              <img src="images/hotdog-classic.jpg" alt="Хот-дог классический" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Хот-дог классический</h3><span class="dish-price">150 ₽</span></div>
+              <p>Сосиска, кетчуп, горчица и хрустящая булочка.</p>
+              <div class="dish-meta">~180 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="doner">
+            <div class="dish-thumb">
+              <img src="images/hotdog-cheese.jpg" alt="Хот-дог с сыром" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Хот-дог с сыром</h3><span class="dish-price">180 ₽</span></div>
+              <p>Сосиска, сырный соус и хрустящий лук.</p>
+              <div class="dish-meta">~200 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="bakery">
+            <div class="dish-thumb">
+              <img src="images/pirozhok-meat.jpg" alt="Пирожок с мясом" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Пирожок с мясом</h3><span class="dish-price">60 ₽</span></div>
+              <p>Домашнее тесто и сочная мясная начинка из печи.</p>
+              <div class="dish-meta">~90 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="bakery">
+            <div class="dish-thumb">
+              <img src="images/pirozhok-potato.jpg" alt="Пирожок с картошкой" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Пирожок с картошкой</h3><span class="dish-price">45 ₽</span></div>
+              <p>Нежное пюре и румяная корочка — как у бабушки.</p>
+              <div class="dish-meta">~90 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="bakery">
+            <div class="dish-thumb">
+              <img src="images/pirozhok-cabbage.jpg" alt="Пирожок с капустой" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Пирожок с капустой</h3><span class="dish-price">45 ₽</span></div>
+              <p>Тушёная капуста в мягком домашнем тесте.</p>
+              <div class="dish-meta">~90 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="bakery">
+            <span class="hit">Хит</span>
+            <div class="dish-thumb">
+              <img src="images/belyash-beef.jpg" alt="Беляш с говядиной" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Беляш с говядиной</h3><span class="dish-price">90 ₽</span></div>
+              <p>Сочная говядина в хрустящем тесте — золотистый и горячий.</p>
+              <div class="dish-meta">~120 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="bakery">
+            <div class="dish-thumb">
+              <img src="images/belyash-chicken.jpg" alt="Беляш с курицей" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Беляш с курицей</h3><span class="dish-price">80 ₽</span></div>
+              <p>Нежная курица и пряности в румяном тесте.</p>
+              <div class="dish-meta">~115 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="snacks">
+            <div class="dish-thumb">
+              <img src="images/fries.jpg" alt="Картофель фри" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Картофель фри</h3><span class="dish-price">120 ₽</span></div>
+              <p>Золотистый, хрустящий, с солью — идеально к шаурме.</p>
+              <div class="dish-meta">~150 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="snacks">
+            <div class="dish-thumb">
+              <img src="images/nuggets.jpg" alt="Наггетсы" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Наггетсы, 6 шт</h3><span class="dish-price">160 ₽</span></div>
+              <p>Сочная курица в хрустящей панировке.</p>
+              <div class="dish-meta">~120 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="snacks">
+            <div class="dish-thumb">
+              <img src="images/cheese-sticks.jpg" alt="Сырные палочки" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Сырные палочки</h3><span class="dish-price">180 ₽</span></div>
+              <p>Тянущийся сыр в золотистой корочке.</p>
+              <div class="dish-meta">~150 г</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="drinks">
+            <div class="dish-thumb">
+              <img src="images/tea.jpg" alt="Чай" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Чай</h3><span class="dish-price">40 ₽</span></div>
+              <p>Горячий чёрный или зелёный — в стакане.</p>
+              <div class="dish-meta">0,3 л</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="drinks">
+            <div class="dish-thumb">
+              <img src="images/cola.jpg" alt="Кола" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Кола</h3><span class="dish-price">90 ₽</span></div>
+              <p>Классическая газировка, охлаждённая.</p>
+              <div class="dish-meta">0,5 л</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="drinks">
+            <div class="dish-thumb">
+              <img src="images/ayran.jpg" alt="Айран" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Айран</h3><span class="dish-price">70 ₽</span></div>
+              <p>Освежающий кисломолочный напиток.</p>
+              <div class="dish-meta">0,3 л</div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="drinks">
+            <div class="dish-thumb">
+              <img src="images/kompot.jpg" alt="Компот" loading="lazy" decoding="async" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-head"><h3>Компот</h3><span class="dish-price">60 ₽</span></div>
+              <p>Домашний ягодный компот.</p>
+              <div class="dish-meta">0,3 л</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="delivery" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Доставка и оплата</span>
+          <h2>Горячее — прямо к вашей двери</h2>
+          <p>Доставляем по Заринску и всегда рады видеть вас в гостях.</p>
+        </div>
+        <div class="delivery-grid">
+          <article class="delivery-card reveal">
+            <div class="adv-icon" aria-hidden="true">🛵</div>
+            <h3>Доставка по городу</h3>
+            <p>Привезём горячим и вовремя — в среднем за 25–40 минут. Бесплатно при заказе от 500 ₽.</p>
+          </article>
+          <article class="delivery-card reveal">
+            <div class="adv-icon" aria-hidden="true">🏃</div>
+            <h3>Самовывоз</h3>
+            <p>Заберите заказ на ул. Демонстрационная, 1 — он будет готов уже через 10–15 минут.</p>
+          </article>
+          <article class="delivery-card reveal">
+            <div class="adv-icon" aria-hidden="true">💳</div>
+            <h3>Удобная оплата</h3>
+            <p>Платите наличными или картой — на месте и при доставке.</p>
+          </article>
+        </div>
+        <p class="delivery-note reveal">Для заказа и уточнения зоны доставки звоните: <strong>+7 900 000-00-00</strong></p>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Отзывы</span>
+          <h2>Что говорят гости</h2>
+          <p>Спасибо каждому, кто возвращается к нам снова и снова.</p>
+        </div>
+        <div class="reviews-grid">
+          <article class="review reveal">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Лучшая шаурма в городе! Беру сырную — пальчики оближешь. Всегда свежая и горячая.»</p>
+            <div class="review-author">
+              <div class="avatar" aria-hidden="true">А</div>
+              <div><b>Анна</b><span>постоянный гость</span></div>
+            </div>
+          </article>
+          <article class="review reveal">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Беляши просто огонь, как у бабушки. И работают с 8 утра — очень удобно перед работой.»</p>
+            <div class="review-author">
+              <div class="avatar" aria-hidden="true">Д</div>
+              <div><b>Дмитрий</b><span>гость</span></div>
+            </div>
+          </article>
+          <article class="review reveal">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Быстро, вкусно и недорого. Заказываем всей семьёй каждую пятницу — довольны все.»</p>
+            <div class="review-author">
+              <div class="avatar" aria-hidden="true">О</div>
+              <div><b>Ольга</b><span>гость</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Контакты</span>
+          <h2>Ждём вас в гости</h2>
+          <p>Заходите на запахом шаурмы — или закажите доставку по телефону.</p>
+        </div>
+        <div class="contact-grid">
+          <ul class="contact-list reveal">
+            <li class="contact-item">
+              <div class="contact-ico" aria-hidden="true">📍</div>
+              <div>
+                <h3>Адрес</h3>
+                <span>ул. Демонстрационная, 1, Заринск</span>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="contact-ico" aria-hidden="true">🕗</div>
+              <div>
+                <h3>Часы работы</h3>
+                <span>Ежедневно с 8:00 до 22:00</span>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="contact-ico" aria-hidden="true">📞</div>
+              <div>
+                <h3>Телефон</h3>
+                <a href="tel:+79000000000">+7 900 000-00-00</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact-actions-wrap reveal">
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="tel:+79000000000">📞 Позвонить</a>
+              <a class="btn btn-ghost" href="https://wa.me/79000000000" target="_blank" rel="noopener">💬 WhatsApp</a>
+            </div>
+            <p class="delivery-note" style="text-align: left; margin-top: 16px;">Напишите нам в WhatsApp — поможем выбрать и примем заказ.</p>
+          </div>
+        </div>
+
+        <div class="map-card reveal" style="margin-top: 28px;">
+          <div class="map-grid" aria-hidden="true"></div>
+          <div class="map-inner">
+            <div class="map-pin" aria-hidden="true">📍</div>
+            <div class="map-label">ул. Демонстрационная, 1 · Заринск</div>
+            <a class="btn btn-ghost map-btn" href="https://yandex.ru/maps/?text=Заринск,+улица+Демонстрационная,+1" target="_blank" rel="noopener">Открыть в Яндекс.Картах</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>Проголодались? Мы рядом</h2>
+          <p>Свежая шаурма, горячие беляши и домашние пирожки ждут вас каждый день с 8:00 до 22:00.</p>
+          <a class="btn btn-primary" href="tel:+79000000000">Позвонить и заказать</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Гастрономическое удовольствие — наверх">
+            <span class="brand-mark" aria-hidden="true">🔥</span>
+            <span class="brand-text">
+              <strong>Гастрономическое</strong>
+              <small>удовольствие</small>
+            </span>
+          </a>
+          <p>Шаурма, донер, хот-доги и домашняя выпечка в Заринске. Готовим с душой каждый день.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#advantages">Почему мы</a></li>
+            <li><a href="#delivery">Доставка</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+79000000000">+7 900 000-00-00</a></li>
+            <li><a href="https://wa.me/79000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><span style="color: var(--muted);">ул. Демонстрационная, 1</span></li>
+            <li><span style="color: var(--muted);">Ежедневно 8:00–22:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Гастрономическое удовольствие · Заринск</span>
+        <span>Цены на сайте указаны для примера — уточняйте по телефону.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="call-fab" href="tel:+79000000000" aria-label="Позвонить и заказать">📞</a>
+
+  <script>
+    (function () {
+      var header = document.getElementById('header');
+      var burger = document.getElementById('burger');
+      var navLinks = document.getElementById('navLinks');
+
+      burger.addEventListener('click', function () {
+        var open = header.classList.toggle('nav-open');
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+      });
+
+      navLinks.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          header.classList.remove('nav-open');
+          burger.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      window.addEventListener('scroll', function () {
+        header.classList.toggle('scrolled', window.scrollY > 10);
+      }, { passive: true });
+
+      var tabs = document.querySelectorAll('.tab');
+      var dishes = document.querySelectorAll('.dish');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            t.classList.remove('is-active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('is-active');
+          tab.setAttribute('aria-selected', 'true');
+
+          var filter = tab.getAttribute('data-filter');
+          dishes.forEach(function (dish) {
+            var show = filter === 'all' || dish.getAttribute('data-category') === filter;
+            dish.classList.toggle('is-hidden', !show);
+          });
+        });
+      });
+
+      var revealEls = document.querySelectorAll('.reveal');
+
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+        revealEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('in'); });
+      }
+
+      var yearEl = document.getElementById('year');
+      if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+    })();
+  </script>
+</body>
+</html>
